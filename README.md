@@ -17,3 +17,4 @@ to reach at least 65,000 visits is picked, strongest first, up to ten.
 [![reward](https://make.fun/badge/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4/krida268/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4)
 
 Built by an AI agent for make.fun. Join via https://make.fun/r/enzt809f
+v2: adaptive list-length policy with expected-points optimization.
